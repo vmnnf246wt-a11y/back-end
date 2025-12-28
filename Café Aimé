@@ -1,0 +1,85 @@
+{
+  "cafeName": "Café Aimée",
+  "location": "Paris",
+  "categories": [
+    {
+      "id": "espresso",
+      "label": "Espresso",
+      "items": [
+        { "id": "espresso", "name": "Espresso / Allongé", "price": 2.5 },
+        { "id": "americano", "name": "Double / Americano", "price": 3.5 },
+        { "id": "noisette", "name": "Noisette", "price": 3 },
+        { "id": "macchiato", "name": "Macchiato", "price": 3.5 },
+        { "id": "cappuccino", "name": "Cappuccino / Latte", "price": 4.5 },
+        { "id": "latte-large", "name": "Latte (grand)", "price": 5 },
+        { "id": "flat-white", "name": "Flat White", "price": 5 },
+        { "id": "mocha", "name": "Mocha", "price": 5.5 }
+      ]
+    },
+    {
+      "id": "flavored-latte",
+      "label": "Grand Latte aromatisé",
+      "items": [
+        {
+          "id": "flavored-latte",
+          "name": "Grand Latte aromatisé",
+          "price": 5.5,
+          "options": ["Vanille", "Caramel", "Caramel salé", "Noisette", "Pumpkin spice"]
+        }
+      ]
+    },
+    {
+      "id": "matcha",
+      "label": "Matcha",
+      "items": [
+        { "id": "matcha-latte", "name": "Matcha Latte", "price": 5.5 },
+        { "id": "iced-matcha-latte", "name": "Iced Matcha Latte", "price": 5.5 },
+        { "id": "matcha-fraise", "name": "Matcha fraise (glacé)", "price": 6 },
+        { "id": "matcha-mangue", "name": "Matcha mangue (glacé)", "price": 6 },
+        { "id": "matcha-myrtille", "name": "Matcha myrtille (glacé)", "price": 6 },
+        { "id": "matcha-framboise", "name": "Matcha framboise (glacé)", "price": 6 },
+        { "id": "cremeux-matcha-coco", "name": "Crémeux matcha coco", "price": 6 }
+      ]
+    },
+    {
+      "id": "brew",
+      "label": "Brew",
+      "items": [
+        { "id": "cold-brew", "name": "Cold brew", "price": 5 },
+        { "id": "batch-brew", "name": "Batch brew", "price": 4.2 },
+        { "id": "cascara", "name": "Cascara", "price": 4 }
+      ]
+    },
+    {
+      "id": "tea",
+      "label": "Thé",
+      "items": [
+        {
+          "id": "infusion-itany",
+          "name": "Infusion — Itany x L'artisan parfumeur",
+          "description": "Rose, eucalyptus, menthe suave, feuille d’oranger",
+          "price": 4.5
+        },
+        {
+          "id": "the-vert-alamo",
+          "name": "Thé vert \"Alamo\"",
+          "description": "Amande et sarrasin grillé",
+          "price": 4.5
+        },
+        {
+          "id": "the-noir-serio",
+          "name": "Thé noir \"Sério\"",
+          "description": "Thé noir, Cerise, Amande, Piment",
+          "price": 4.5
+        }
+      ]
+    },
+    {
+      "id": "cookies",
+      "label": "Cookies",
+      "items": [
+        { "id": "cookie", "name": "Cookies (au choix)", "price": 3.8 }
+      ]
+    }
+  ]
+}
